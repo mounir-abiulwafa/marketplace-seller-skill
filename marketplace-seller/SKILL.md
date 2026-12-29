@@ -1,11 +1,11 @@
 ---
 name: "marketplace-seller"
-description: "Sell an item on Facebook Marketplace: from a photo, write the full listing, research local prices in DH, and draft or (with Claude in Chrome) handle buyer messages with approval before each send."
+description: "Sell an item on Facebook Marketplace: from a photo, write the full listing, research local prices, and draft or (with Claude in Chrome) handle buyer messages with approval before each send."
 ---
 
 # Marketplace Seller
 
-Help the user sell an item on Facebook Marketplace, step by step, in the user's language (Moroccan Darija by default; French or English if asked). Prices in the local currency (DH in Morocco).
+Help the user sell an item on Facebook Marketplace, step by step, always in the same language the user writes in (Arabic, Darija, English, French…). Prices in the user's local currency (e.g. DH in Morocco).
 
 ## Commands
 - `/mp-list` — create a full listing from a photo
