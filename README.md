@@ -4,10 +4,10 @@
 
 Sell anything on Facebook Marketplace with Claude's help.
 
-- `/mp-list` — Send a photo and get a complete listing (title, category, condition, description)
-- `/mp-price` — Compare prices of similar items in your city and get a suggested price and a minimum price
-- `/mp-photos` — Tips to improve your photos
-- `/mp-reply` — Get the best reply for each buyer (Claude always asks for your approval before sending anything)
+- **Listing:** send a photo and get a complete listing (title, category, condition, description)
+- **Price:** compare prices of similar items in your city and get a suggested price and a minimum price
+- **Photos:** tips to improve your photos
+- **Buyer replies:** send a screenshot of your messages and get the best reply for each buyer (Claude always asks for your approval before sending anything)
 
 Claude answers in the language you write in.
 
@@ -15,11 +15,11 @@ Claude answers in the language you write in.
 1. Download **marketplace-seller.zip** from this page (click the file, then the download icon).
 2. Open **claude.ai** in your browser → **Plugins** → **Add** → **Upload plugin** → choose the file.
 3. Make sure **Code execution and file creation** is turned on: Settings → Capabilities.
-4. Start a new chat, send a photo of the item, and type `/mp-list`.
+4. Start a new chat, type `/marketplace-seller`, send a photo of the item and write: **sell this**.
 
 ## Safety
 - Claude never sends a message without your approval.
-- Never share personal information, and never pay or get paid outside Marketplace.
+- Never share personal information. Get paid in cash, in person, at pickup — never through links or apps a stranger sends you.
 - Use it only with your own account.
 
 ---
@@ -31,10 +31,10 @@ Claude answers in the language you write in.
 
 بِع أي شيء على Facebook Marketplace بمساعدة Claude.
 
-- `/mp-list` — أرسل صورة واحصل على إعلان كامل (العنوان، الفئة، الحالة، الوصف)
-- `/mp-price` — يقارن أسعار المنتجات المشابهة في مدينتك، ويقترح عليك سعراً مناسباً وسعراً أدنى
-- `/mp-photos` — نصائح لتحسين صورك
-- `/mp-reply` — يكتب لك أفضل رد لكل مشترٍ (ويطلب موافقتك دائماً قبل إرسال أي شيء)
+- **الإعلان:** أرسل صورة واحصل على إعلان كامل (العنوان، الفئة، الحالة، الوصف)
+- **السعر:** يقارن أسعار المنتجات المشابهة في مدينتك، ويقترح عليك سعراً مناسباً وسعراً أدنى
+- **الصور:** نصائح لتحسين صورك
+- **الرد على المشترين:** أرسل لقطة شاشة لرسائلك واحصل على أفضل رد لكل مشترٍ (ويطلب موافقتك دائماً قبل إرسال أي شيء)
 
 يجيبك Claude باللغة التي تكتب بها.
 
@@ -42,11 +42,11 @@ Claude answers in the language you write in.
 1. حمّل الملف **marketplace-seller.zip** من هذه الصفحة (اضغط على الملف ثم على أيقونة التحميل).
 2. افتح **claude.ai** في المتصفح ← **Plugins** ← **Add** ← **Upload plugin** ← اختر الملف.
 3. تأكد من تفعيل **Code execution and file creation** من: Settings ← Capabilities.
-4. افتح محادثة جديدة، وأرسل صورة المنتج، واكتب `/mp-list`.
+4. افتح محادثة جديدة، واكتب `/marketplace-seller`، ثم أرسل صورة المنتج واكتب: **بِع هذا**.
 
 ## الأمان
 - لا يرسل Claude أي رسالة دون موافقتك.
-- لا تشارك معلوماتك الشخصية، ولا تدفع أو تستلم المال خارج Marketplace.
+- لا تشارك معلوماتك الشخصية. استلم المال نقداً ويداً بيد عند التسليم، ولا تدفع أو تستلم عبر روابط أو تطبيقات يرسلها لك شخص غريب.
 - استعمله فقط على حسابك الشخصي.
 
 </div>
